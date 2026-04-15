@@ -1,0 +1,21 @@
+<nav>
+  <ul id="menu-list">
+    <li><button data-section="Dashboard">Dashboard</button></li>
+    <li><button data-section="Settings">Settings</button></li>
+  </ul>
+</nav>
+
+<script>
+  import { activeSection } from "../store.js";
+
+  // Find all buttons and add click listeners
+  const buttons = document.querySelectorAll("[data-section]");
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const section = btn.getAttribute("data-section");
+      // Update the shared Nano Store
+      activeSection.set(section);
+    });
+  });
+</script>

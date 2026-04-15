@@ -12,6 +12,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.6"
+    "@astrojs/solid-js": "^6.0.1",
+    "@nanostores/solid": "^1.1.1",
+    "astro": "^6.1.6",
+    "nanostores": "^1.2.0",
+    "solid": "^0.2.1",
+    "solid-js": "^1.9.12"
   }
 }
